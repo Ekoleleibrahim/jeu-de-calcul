@@ -29,7 +29,7 @@ body{
     top: 10px; right: 10px;
     background-color: var(--response);
     color: white;
-    padding: 10px 30px;
+    padding: 5px 30px;
 }
 
 .wrapper{
@@ -59,12 +59,10 @@ body{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
-    place-items: center;
 }
 
-.btn{
+.grand-btn{
     width: 100%;
-    padding: 20px;
     border: 2px solid var(--white);
     background-color: var(--response);
     color: var(--white);
@@ -72,4 +70,46 @@ body{
     place-items: center;
     border-radius: 4px;
     cursor: pointer;
+    text-decoration: none;
+}
+
+label {
+    display: block;
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+}
+
+input{
+    display: none;
+}
+
+.correct{
+    width: 100%;
+    background-color: var(--response);
+    color: var(--white);
+    display: grid;
+    place-items: center;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    outline: 2px solid green;
+    outline-offset: 2px;
+}
+
+.incorrect{
+    width: 100%;
+    background-color: var(--response);
+    color: var(--white);
+    display: grid;
+    place-items: center;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    outline: 2px solid red;
+    outline-offset: 2px;
 }
