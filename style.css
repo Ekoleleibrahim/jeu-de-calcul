@@ -10,8 +10,8 @@
     --white : #fff;
     --card : #0096c7;
     --response: #023047;
-    --red: #e63946;
-    --green: #70e000;
+    --red: #91121c;
+    --green: #12580d;
 }
 
 body{
@@ -61,25 +61,23 @@ body{
     gap: 20px;
 }
 
-.grand-btn{
+.grand-btn {
     width: 100%;
-    border: 2px solid var(--white);
     background-color: var(--response);
     color: var(--white);
     display: grid;
     place-items: center;
+    border: 2px solid var(--white);
     border-radius: 4px;
-    cursor: pointer;
-    text-decoration: none;
 }
 
-label {
-    display: block;
-    padding: 20px;
-    width: 100%;
-    height: 100%;
+.btn{
     display: grid;
     place-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    cursor: pointer;
 }
 
 input{
@@ -88,28 +86,24 @@ input{
 
 .correct{
     width: 100%;
-    background-color: var(--response);
+    background-color: var(--green);
     color: var(--white);
     display: grid;
     place-items: center;
-    border-radius: 4px;
-    cursor: pointer;
     border: none;
-    text-decoration: none;
-    outline: 2px solid green;
+    border-radius: 4px;
+    outline: 2px solid var(--green);
     outline-offset: 2px;
 }
 
 .incorrect{
     width: 100%;
-    background-color: var(--response);
+    background-color: var(--red);
     color: var(--white);
     display: grid;
     place-items: center;
-    border-radius: 4px;
-    cursor: pointer;
     border: none;
-    text-decoration: none;
-    outline: 2px solid red;
+    border-radius: 4px;
+    outline: 2px solid var(--red);
     outline-offset: 2px;
 }
