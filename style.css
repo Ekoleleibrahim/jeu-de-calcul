@@ -152,7 +152,7 @@ input{
 }
 
 
-@media screen and (min-width: 720px) {
+@media screen and (min-width: 600px) {
     body{
         font-size: 1.6em;
         font-family: 'Courier New', Courier, monospace;
