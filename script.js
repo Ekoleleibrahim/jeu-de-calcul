@@ -199,6 +199,35 @@
     }
 
 
+    // function choisirReponsesAletoire() {
+    //     var numbers = [
+    //         Math.floor(Math.random() * 4),
+    //         Math.floor(Math.random() * 4),
+    //         Math.floor(Math.random() * 4),
+    //         Math.floor(Math.random() * 4)
+    //     ];
+
+    //     console.log(numbers);
+
+    //     while (true) {
+    //         for (var i = 0; i < numbers.length; i++) {
+                
+    //             for (var j = i + 1; j < numbers.length; j++) {
+
+    //                 if (numbers[i] === numbers[j]) {
+    //                     numbers[i] = Math.floor(Math.random() * 4);
+    //                 }
+    //             }
+    //         }
+    //         break;
+    //     }
+       
+        
+        
+        
+    // }
+
+
 
     function lancerApp() {
 
@@ -211,6 +240,7 @@
     }
 
     lancerApp();
+    
 
 
 }) ();
