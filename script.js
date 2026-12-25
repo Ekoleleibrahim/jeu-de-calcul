@@ -22,8 +22,6 @@
             Math.floor(Math.random() * (10 + 1)) + Math.floor(Math.random() * (10 + 1)),
             Math.floor(Math.random() * (10 + 1)) + Math.floor(Math.random() * (10 + 1))
         ];
-
-        console.log(arrayResponses);
         
 
         while (true) {
@@ -44,8 +42,6 @@
             }
             break;
         } 
-
-        console.log(arrayResponses);
         
         
         
@@ -119,7 +115,7 @@
 
 
 
-    function verificationBonneReponse(tableau) {
+    function verificationBonneReponse(tableau, mauvaiseReponse) {
 
         tableau.forEach(function(item) {
 
@@ -148,16 +144,15 @@
 
                     }
                     else {
-                        score--;
-                        console.log(score);
+                        mauvaiseReponse--;
                         
                         this.parentElement.classList.add('incorrect');
 
-                        if (score === -3) {
-                            score = 0;
-                            affichageMessageGameOver();
+                        if (mauvaiseReponse === -3) {
+                            setTimeout(function() {
+                                affichageMessageGameOver();
+                            }, 200);
                         }
-                        
                     }
                 }
             }, false);
@@ -199,35 +194,6 @@
     }
 
 
-    // function choisirReponsesAletoire() {
-    //     var numbers = [
-    //         Math.floor(Math.random() * 4),
-    //         Math.floor(Math.random() * 4),
-    //         Math.floor(Math.random() * 4),
-    //         Math.floor(Math.random() * 4)
-    //     ];
-
-    //     console.log(numbers);
-
-    //     while (true) {
-    //         for (var i = 0; i < numbers.length; i++) {
-                
-    //             for (var j = i + 1; j < numbers.length; j++) {
-
-    //                 if (numbers[i] === numbers[j]) {
-    //                     numbers[i] = Math.floor(Math.random() * 4);
-    //                 }
-    //             }
-    //         }
-    //         break;
-    //     }
-       
-        
-        
-        
-    // }
-
-
 
     function lancerApp() {
 
@@ -236,7 +202,7 @@
         inputs.forEach(function(item) {
             gererLesStylesDesBoutons(item);
         });
-        verificationBonneReponse(inputs);
+        verificationBonneReponse(inputs, 0);
     }
 
     lancerApp();
