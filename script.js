@@ -22,6 +22,11 @@
             Math.floor(Math.random() * (10 + 1)) + Math.floor(Math.random() * (10 + 1)),
             Math.floor(Math.random() * (10 + 1)) + Math.floor(Math.random() * (10 + 1))
         ];
+
+        arrayResponses.sort(function() {
+            return Math.random() - 0.5;
+        });
+        
         
 
         while (true) {
@@ -42,9 +47,7 @@
             }
             break;
         } 
-        
-        
-        
+    
     }
 
 
@@ -202,11 +205,8 @@
         inputs.forEach(function(item) {
             gererLesStylesDesBoutons(item);
         });
-        verificationBonneReponse(inputs, 0);
+        verificationBonneReponse(inputs, 0);   
     }
 
     lancerApp();
-    
-
-
 }) ();
